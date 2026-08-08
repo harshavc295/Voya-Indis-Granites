@@ -337,6 +337,15 @@
     .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--gold); }
     .form-group textarea { resize: vertical; min-height: 110px; }
     .form-group select { appearance: none; cursor: pointer; }
+    .form-hint { font-size: 0.68rem; color: var(--muted); line-height: 1.6; margin-top: 6px; }
+    .phone-fieldset { border: none; margin: 0; padding: 0; }
+    .phone-fieldset legend { font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 7px; padding: 0; width: 100%; }
+    .phone-field-row { display: flex; gap: 8px; }
+    .dial-code-wrap { display: flex; align-items: center; flex: 0 0 78px; background: rgba(28,26,24,0.06); border: 1px solid rgba(139,111,78,0.25); transition: border-color 0.25s; }
+    .dial-code-wrap:focus-within { border-color: var(--gold); }
+    .dial-code-prefix { padding-left: 12px; color: var(--muted); font-size: 0.88rem; user-select: none; }
+    .dial-code-input { border: none !important; background: transparent !important; padding-left: 4px !important; padding-right: 6px !important; flex: 1; min-width: 0; }
+    .phone-number-input { flex: 1; min-width: 0; }
     .form-success { display: none; background: rgba(184,147,90,0.1); border: 1px solid rgba(184,147,90,0.4); padding: 18px 24px; color: var(--accent); font-size: 0.88rem; line-height: 1.7; margin-top: 20px; text-align: center; }
 
     /* ── ANIMATIONS ───────────────────────────────────────────────── */
@@ -958,9 +967,42 @@ footer.vf3{display:block!important;padding:0!important;grid-template-columns:uns
             <input type="text" id="fullName" name="fullName" required/>
           </div>
           <div class="form-group">
-            <label for="emailwa">Email / WhatsApp *</label>
-            <input type="text" id="emailwa" name="emailwa" required
-                   placeholder="email@example.com or +1 234 567 8900"/>
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required
+                   placeholder="email@example.com"/>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="country">Country *</label>
+            <input type="text" id="country" name="country" required
+                   autocomplete="country-name"
+                   placeholder="Enter your country"/>
+          </div>
+          <div class="form-group">
+            <fieldset class="phone-fieldset">
+              <legend>Phone / WhatsApp *</legend>
+              <div class="phone-field-row">
+                <div class="dial-code-wrap">
+                  <span class="dial-code-prefix" aria-hidden="true">+</span>
+                  <input type="text" id="dialCode" name="dialCode" required
+                         inputmode="numeric"
+                         placeholder="91"
+                         pattern="^[0-9]{1,4}$"
+                         title="Country dial code digits only, e.g. 91"
+                         aria-label="Country dial code, digits only, without the plus sign"
+                         class="dial-code-input"/>
+                </div>
+                <input type="tel" id="phoneNumber" name="phoneNumber" required
+                       placeholder="98765 43210"
+                       pattern="^[0-9\s\-]{4,14}$"
+                       title="Phone number, without the country code"
+                       aria-label="Phone number"
+                       class="phone-number-input"/>
+              </div>
+            </fieldset>
+            <span class="form-hint">Enter your dial code and number separately — e.g. 91 and 98765 43210.</span>
           </div>
         </div>
 
