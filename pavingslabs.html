@@ -10,118 +10,82 @@
   <title>Paving Slabs — Voya Indis Co.</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet"/>
   <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    
     :root{--ink:#1c1a18;--stone:#f2ede6;--warm:#c4a882;--accent:#8b6f4e;--granite:#4a4440;--muted:#696460;--line:rgba(139,111,78,0.15);--white:#ffffff;--gold:#b8935a;--gold-dark:#7d6440}
-    body{background:var(--white);color:var(--ink);font-family:'Jost',sans-serif;font-weight:300;overflow-x:hidden}
+    
     nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:0 60px;height:70px;overflow:hidden;background:var(--ink);border-bottom:2px solid var(--gold)}
-    .logo-wrap{text-decoration:none}
+    
     .nav-logo{height:120px;width:auto;object-fit:contain;mix-blend-mode:lighten}
-    nav ul{list-style:none;display:flex;align-items:center}
-    nav ul li a{display:block;padding:0 20px;height:70px;line-height:70px;text-decoration:none;color:rgba(255,255,255,0.6);font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;transition:all 0.3s}
-    nav ul li a:hover{color:var(--gold)}
-    .nav-cta{background:var(--gold)!important;color:var(--ink)!important;font-weight:500!important;letter-spacing:0.12em;height:36px!important;line-height:36px!important;margin-left:4px;padding:0 20px!important}
-    .nav-brochure{display:inline-flex!important;align-items:center!important;gap:6px!important;color:rgba(255,255,255,0.55)!important;font-size:0.65rem!important;letter-spacing:0.12em!important;border:1px solid rgba(184,147,90,0.28)!important;height:36px!important;line-height:34px!important;padding:0 18px!important;margin:0 6px!important;border-radius:1px;transition:border-color 0.3s,color 0.3s!important}
-    .nav-brochure:hover{color:var(--gold)!important;border-color:rgba(184,147,90,0.6)!important}
+    
+    
+    
+    
+    
+    
 
     .page-hero{padding:140px 60px 80px;background:var(--ink);position:relative;overflow:hidden}
-    .page-hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,0.012) 0px,rgba(255,255,255,0.012) 1px,transparent 1px,transparent 40px)}
-    .breadcrumb{font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:20px;position:relative;z-index:1}
-    .breadcrumb a{color:var(--gold);text-decoration:none}
-    .page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,6.5vw,96px);font-weight:300;color:var(--white);line-height:1.0;position:relative;z-index:1}
-    .page-hero h1 em{font-style:italic;color:var(--gold)}
+    
+    
+    
+    
+    
     .page-hero-sub{font-size:1rem;color:rgba(255,255,255,0.6);max-width:560px;line-height:1.9;margin-top:20px;position:relative;z-index:1}
     
     .gallery-section{padding:80px 60px;background:var(--stone);border-top:1px solid rgba(139,111,78,0.15)}
-    .sec-label{font-size:0.62rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:28px}
-    .specs-section{padding:80px 60px;background:var(--stone)}
+    
+    
     .specs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:1px solid var(--line)}
-    .spec-block{background:var(--stone);padding:44px 40px}
-    .spec-block h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--ink);margin-bottom:20px;letter-spacing:0.04em}
-    .spec-tags{display:flex;flex-wrap:wrap;gap:8px}
-    .spec-tag{font-size:0.72rem;letter-spacing:0.06em;background:rgba(28,26,24,0.07);color:var(--granite);padding:6px 14px}
-    .spec-list{list-style:none}
-    .spec-list li{font-size:0.82rem;color:var(--muted);padding:6px 0;border-bottom:1px solid var(--line);line-height:1.6}
-    .spec-list li:last-child{border-bottom:none}
-    .use-block{background:var(--stone);padding:44px 40px}
-    .use-block h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--ink);margin-bottom:20px;letter-spacing:0.04em}
-    .use-block p{font-size:0.84rem;color:var(--muted);line-height:1.9}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     .cta-bar{background:var(--granite);padding:64px 60px;display:flex;justify-content:space-between;align-items:center}
     .cta-bar-text h3{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--white);margin-bottom:8px}
     .cta-bar-text p{font-size:0.85rem;color:rgba(255,255,255,0.6);line-height:1.8}
     .cta-bar-actions{display:flex;gap:14px;flex-shrink:0}
     .btn-gold{background:var(--gold);color:var(--ink);padding:13px 32px;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;transition:background 0.3s;display:inline-block;font-weight:500}
-    .btn-gold:hover{background:#a07840;color:var(--white)}
+    
     .btn-outline-light{border:1px solid rgba(255,255,255,0.25);color:rgba(255,255,255,0.7);padding:13px 32px;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;transition:all 0.3s;display:inline-block}
-    .btn-outline-light:hover{border-color:var(--gold);color:var(--gold)}
-    .also-explore{padding:80px 60px;background:var(--ink);border-top:1px solid rgba(184,147,90,0.15)}
-    .also-explore .sec-label{color:var(--gold);margin-bottom:10px}
-    .also-explore-heading{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,44px);font-weight:300;color:var(--white);margin-bottom:48px;line-height:1.15}
-    .also-explore-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px}
-    .explore-card{position:relative;overflow:hidden;background:var(--granite);text-decoration:none;display:block}
-    .explore-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform 0.55s ease,opacity 0.55s ease;opacity:0.75}
-    .explore-card:hover img{transform:scale(1.05);opacity:0.9}
-    .explore-card-body{padding:28px 32px;display:flex;justify-content:space-between;align-items:center;background:rgba(28,26,24,0.92);border-top:1px solid rgba(184,147,90,0.18);transition:background 0.3s}
-    .explore-card:hover .explore-card-body{background:rgba(28,26,24,1)}
-    .explore-card-name{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:300;color:var(--white);letter-spacing:0.03em}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     .explore-card-link{font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
-    .nav-hamburger{display:none;flex-direction:column;justify-content:space-between;width:30px;height:20px;background:none;border:none;cursor:pointer;padding:0}
+    
     .nav-hamburger span{display:block;width:24px;height:2px;background:var(--gold);border-radius:2px;transition:transform 0.3s,opacity 0.3s;transform-origin:center}
     .nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
     .nav-hamburger.open span:nth-child(2){opacity:0}
     .nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-    .nav-mobile-menu{display:none;flex-direction:column;position:fixed;top:70px;left:0;right:0;background:var(--ink);border-bottom:2px solid var(--gold);z-index:99}
+    
     .nav-mobile-menu.open{display:flex}
     .nav-mobile-menu a{display:block;padding:14px 28px;color:rgba(255,255,255,0.65);text-decoration:none;font-size:0.75rem;letter-spacing:0.14em;text-transform:uppercase;border-bottom:1px solid rgba(184,147,90,0.08);transition:color 0.2s,background 0.2s}
     .nav-mobile-menu a:hover{color:var(--gold);background:rgba(184,147,90,0.05)}
-    .nav-mobile-menu .nav-cta{background:var(--gold)!important;color:var(--ink)!important;font-weight:500!important}
+    
     @media(max-width:900px){nav{padding:0 20px}nav ul{display:none}.nav-hamburger{display:flex}.page-hero{padding:120px 24px 60px}.gallery-section,.specs-section{padding:60px 24px}.specs-grid{grid-template-columns:1fr}.cta-bar{flex-direction:column;gap:32px;padding:48px 24px;text-align:center}.cta-bar-actions{flex-wrap:wrap;justify-content:center}.also-explore{padding:60px 24px}.also-explore-grid{grid-template-columns:1fr}}
   
     /* Products dropdown (matches index.html) */
-    .nav-dropdown { position: relative; overflow: visible; }
-    .nav-dropdown-toggle { cursor: pointer; }
-    .nav-dropdown-toggle .nav-arrow {
-      display: inline-block;
-      width: 0; height: 0;
-      border-left: 4px solid transparent;
-      border-right: 4px solid transparent;
-      border-top: 4px solid rgba(255,255,255,0.5);
-      transition: transform 0.25s, border-top-color 0.25s;
-      flex-shrink: 0;
-      margin-left: 5px;
-    }
-    .nav-dropdown:hover .nav-dropdown-toggle .nav-arrow,
-    .nav-dropdown:focus-within .nav-dropdown-toggle .nav-arrow {
-      transform: rotate(180deg);
-      border-top-color: var(--gold);
-    }
-    .nav-dropdown-menu {
-      display: none;
-      position: absolute;
-      top: 70px; left: 0;
-      background: rgba(20,18,16,0.98);
-      border: 1px solid rgba(184,147,90,0.2);
-      border-top: 2px solid var(--gold);
-      min-width: 210px;
-      z-index: 300;
-      box-shadow: 0 12px 40px rgba(0,0,0,0.5);
-    }
-    .nav-dropdown:hover .nav-dropdown-menu,
-    .nav-dropdown:focus-within .nav-dropdown-menu { display: block; }
-    .nav-dropdown-menu a {
-      display: block;
-      height: auto !important;
-      padding: 13px 20px !important;
-      color: rgba(255,255,255,0.6);
-      text-decoration: none;
-      font-size: 0.68rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      border-bottom: 1px solid rgba(184,147,90,0.08);
-      transition: color 0.2s, background 0.2s;
-      line-height: 1.4 !important;
-    }
-    .nav-dropdown-menu a:last-child { border-bottom: none; }
-    .nav-dropdown-menu a:hover { color: var(--gold); background: rgba(184,147,90,0.06); }
+    
+    
+    
+    
+    
+    
+    
+    
+    
   </style>
   <meta property="og:type" content="website"/><meta property="og:site_name" content="Voya Indis Co."/>
   <meta property="og:title" content="Paving Slabs — Voya Indis Co."/>
@@ -131,33 +95,36 @@
   <link rel="canonical" href="https://www.voyaindisgranites.com/pavingslabs.html"/>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Granite Paving Slabs","description":"Premium granite paving slabs for outdoor flooring and public spaces. Export quality from Andhra Pradesh, India.","brand":{"@type":"Brand","name":"Voya Indis Co."},"category":"Paving Stones"}</script>
   <style>
-    footer.vf3{display:block!important;padding:0!important;grid-template-columns:unset!important;border-top:none!important;color:inherit!important;background:#1c1a18!important}
-    .vf3{background:#1c1a18!important;position:relative;overflow:hidden;font-family:'Jost',sans-serif;font-weight:300}
-    .vf3-bg{position:absolute;inset:0;z-index:0;pointer-events:none;background:repeating-linear-gradient(135deg,rgba(201,165,90,0.025) 0,rgba(201,165,90,0.025) 1px,transparent 1px,transparent 52px),repeating-linear-gradient(45deg,rgba(255,255,255,0.008) 0,rgba(255,255,255,0.008) 1px,transparent 1px,transparent 52px)}
-    .vf3-vignette{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,rgba(201,165,90,0.06) 0%,transparent 65%)}
-    .vf3-topline{height:1px;position:relative;z-index:1;background:linear-gradient(90deg,transparent 0%,rgba(201,165,90,0.25) 15%,#c9a55a 50%,rgba(201,165,90,0.25) 85%,transparent 100%)}
-    .vf3-main{position:relative;z-index:1;padding:44px 80px 40px}
-    .vf3-grid{display:grid;grid-template-columns:1.9fr 1px 1fr 1px 1fr 1px 1fr;align-items:start}
-    .vf3-divider{background:linear-gradient(180deg,transparent 0%,rgba(201,165,90,0.3) 15%,rgba(201,165,90,0.3) 85%,transparent 100%);align-self:stretch;min-height:220px;margin:0 48px}
-    .vf3-logo{display:none}.vf3-wordmark-fb{display:block;font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:400;color:#c9a55a;letter-spacing:0.08em;line-height:1}
-    .vf3-tagrow{display:flex;align-items:center;gap:10px;margin:6px 0 16px}.vf3-tagline-rule{height:1px;background:rgba(201,165,90,0.4);flex:1}.vf3-tagline{font-size:0.58rem;letter-spacing:0.36em;text-transform:uppercase;color:rgba(201,165,90,0.7);white-space:nowrap}
-    .vf3-desc{font-size:0.9rem;color:rgba(255,255,255,0.52);line-height:1.7;margin-bottom:20px;max-width:360px}
-    .vf3-addr-label{display:inline-flex;align-items:center;gap:7px;font-size:0.6rem;letter-spacing:0.26em;text-transform:uppercase;color:#c9a55a;margin-bottom:10px;font-weight:500}
-    .vf3-addr{font-size:0.92rem;color:rgba(255,255,255,0.62);line-height:1.9;margin-bottom:18px}
-    .vf3-col{padding-left:48px}.vf3-col-head{font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;color:#c9a55a;margin-bottom:26px;font-weight:500;display:block}
-    .vf3-col ul{list-style:none;padding:0;margin:0}.vf3-col ul li{margin-bottom:16px}.vf3-col ul li a{text-decoration:none;font-size:0.92rem;color:rgba(255,255,255,0.58);transition:color 0.25s,padding-left 0.25s;display:inline-block}.vf3-col ul li a:hover{color:#c9a55a;padding-left:5px}
-    .vf3-citem{display:flex;align-items:center;gap:13px;margin-bottom:16px}.vf3-citem a{font-size:0.88rem;color:rgba(255,255,255,0.58);text-decoration:none;transition:color 0.25s}.vf3-citem a:hover{color:#c9a55a}
-    .vf3-wa-btn{display:inline-flex;align-items:center;gap:10px;border:1.5px solid rgba(37,211,102,0.5);color:#4cde8a;font-family:'Jost',sans-serif;font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;padding:11px 22px;margin:8px 0 26px;transition:all 0.3s}.vf3-wa-btn:hover{background:rgba(37,211,102,0.07);border-color:rgba(37,211,102,0.8)}
-    .vf3-follow-label{font-size:0.58rem;letter-spacing:0.26em;text-transform:uppercase;color:#c9a55a;margin-bottom:14px;display:block;font-weight:500}
-    .vf3-socials{display:flex;gap:10px}.vf3-soc{width:40px;height:40px;border:1px solid rgba(201,165,90,0.35);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(201,165,90,0.65);text-decoration:none;transition:all 0.3s;flex-shrink:0}.vf3-soc:hover{border-color:#c9a55a;color:#c9a55a;background:rgba(201,165,90,0.06)}
-    .vf3-bottom{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1px 1fr 1px 1fr;align-items:stretch;background:#0f0d0b;border-top:1px solid rgba(201,165,90,0.22)}.vf3-sep{background:rgba(201,165,90,0.25)}.vf3-bcell{display:flex;align-items:center;padding:14px 56px}.vf3-bcell:nth-child(3){justify-content:center}.vf3-bcell:nth-child(5){justify-content:flex-end}
-    .vf3-copy{font-size:0.88rem;color:rgba(255,255,255,0.72)}.vf3-copy b{color:#e8d5a3;font-weight:600}.vf3-global{display:flex;align-items:center;gap:9px;font-size:0.84rem;color:rgba(255,255,255,0.58)}.vf3-global svg{color:rgba(201,165,90,0.8)}
-    .vf3-totop{display:inline-flex;align-items:center;gap:8px;font-size:0.75rem;letter-spacing:0.22em;text-transform:uppercase;color:#c9a55a;text-decoration:none;transition:color 0.25s;font-weight:500}.vf3-totop:hover{color:#e8d5a3}.vf3-totop svg{transition:transform 0.25s}.vf3-totop:hover svg{transform:translateY(-3px)}
-    @media(max-width:960px){.vf3-main{padding:52px 32px 44px}.vf3-grid{grid-template-columns:1fr;gap:48px}.vf3-divider{display:none}.vf3-col{padding-left:0}.vf3-bottom{grid-template-columns:1fr}.vf3-sep{display:none}.vf3-bcell{justify-content:center!important;padding:13px 24px;border-bottom:1px solid rgba(201,165,90,0.1)}.vf3-bcell:last-child{border-bottom:none}}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
   </style>
   <link rel="stylesheet" href="voya-catalog.css"/>
 <link rel="stylesheet" href="voya-a11y.css"/>
 <link rel="stylesheet" href="voya-partials.css"/>
+<link rel="stylesheet" href="voya-product-page.css"/>
+<link rel="stylesheet" href="voya-base.css"/>
+<link rel="stylesheet" href="voya-footer.css"/>
 
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Paving Slabs — Voya Indis Co."/>

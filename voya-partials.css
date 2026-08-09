@@ -37,3 +37,34 @@ nav ul li a.active,
 .nav-mobile-menu a.active {
   color: var(--gold, #b8935a);
 }
+
+/* ── Products dropdown menu (auto-extracted by dedupe_css.py — 
+   identical across all 11 pages, including index.html) ──────────── */
+.nav-dropdown { position: relative; overflow: visible; }
+.nav-dropdown-toggle { cursor: pointer; }
+.nav-dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 70px; left: 0;
+      background: rgba(20,18,16,0.98);
+      border: 1px solid rgba(184,147,90,0.2);
+      border-top: 2px solid var(--gold);
+      min-width: 210px;
+      z-index: 300;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+    }
+.nav-dropdown-menu a {
+      display: block;
+      height: auto !important;
+      padding: 13px 20px !important;
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-bottom: 1px solid rgba(184,147,90,0.08);
+      transition: color 0.2s, background 0.2s;
+      line-height: 1.4 !important;
+    }
+.nav-dropdown-menu a:last-child { border-bottom: none; }
+.nav-dropdown-menu a:hover { color: var(--gold); background: rgba(184,147,90,0.06); }
